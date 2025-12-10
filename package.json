@@ -13,8 +13,7 @@
     "dev": "nodemon --watch src --exec node -r ts-node/register -r tsconfig-paths/register src/index.ts",
     "lint": "eslint \"src/**/*.{ts,tsx,js,jsx}\"",
     "lint:fix": "npm run lint -- --fix",
-    "type-check": "tsc -p tsconfig.json --noEmit",
-    "prepare": "husky install"
+    "type-check": "tsc -p tsconfig.json --noEmit"
   },
   "keywords": [],
   "author": "",

@@ -2,7 +2,7 @@ import cors from 'cors';
 import type { Request, Response } from 'express';
 import express from 'express';
 
-const PORT = 4000;
+const PORT = 8080;
 
 const app = express();
 app.use(express.json());
@@ -13,5 +13,5 @@ app.get('/', (req: Request, res: Response) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Comments service listening on port ${PORT}`);
+  console.log(`Service listening on port ${PORT}`);
 });
